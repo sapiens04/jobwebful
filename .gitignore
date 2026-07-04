@@ -1,0 +1,13 @@
+# Ẩn file môi trường chứa mật khẩu, mật mã
+.env1
+
+# Ẩn các thư mục build hoặc log của Java (nếu chưa có)
+/target/
+*.log
+
+# Ẩn các thư mục chứa dữ liệu upload từ user (tránh làm nặng repo)
+/uploads/cvs
+/.dist
+/.history
+/.idea
+/.tools
